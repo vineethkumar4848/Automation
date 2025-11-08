@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/jdk-25">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/auto-service-annotations-1.1.1.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/auto-service-annotations-1.1.1-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/byte-buddy-1.17.6.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/byte-buddy-1.17.6-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/commons-exec-1.5.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/commons-exec-1.5.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/error_prone_annotations-2.38.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/error_prone_annotations-2.38.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/failureaccess-1.0.3.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/failureaccess-1.0.3-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/guava-33.4.8-jre.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/guava-33.4.8-jre-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/j2objc-annotations-3.0.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/j2objc-annotations-3.0.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/jspecify-1.0.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/jspecify-1.0.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-api-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-api-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-common-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-common-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-context-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-context-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-exporter-logging-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-exporter-logging-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-common-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-common-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-extension-autoconfigure-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-extension-autoconfigure-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-extension-autoconfigure-spi-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-extension-autoconfigure-spi-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-logs-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-logs-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-metrics-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-metrics-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-trace-1.53.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/opentelemetry-sdk-trace-1.53.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-api-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-api-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-chrome-driver-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-chrome-driver-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-chromium-driver-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-chromium-driver-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-devtools-v137-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-devtools-v137-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-devtools-v138-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-devtools-v138-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-devtools-v139-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-devtools-v139-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-edge-driver-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-edge-driver-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-firefox-driver-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-firefox-driver-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-http-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-http-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-ie-driver-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-ie-driver-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-java-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-java-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-json-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-json-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-manager-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-manager-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-os-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-os-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-remote-driver-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-remote-driver-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-safari-driver-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-safari-driver-4.35.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-support-4.35.0.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Java/seleniumjava/selenium-support-4.35.0-sources.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
